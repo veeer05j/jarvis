@@ -1,0 +1,6 @@
+requests
+pyttsx3
+SpeechRecognition
+sounddevice
+psutil
+numpy
